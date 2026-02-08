@@ -56,6 +56,9 @@ flag singletons3
 
 library
   exposed-modules:     Math.LinearMap.Category
+                       Math.Experiments
+                       Math.Indices
+                       Math.Z2Graded
                        Math.LinearMap.Category.Instances.Deriving
                        Math.LinearMap.Coercion
                        Math.VectorSpace.ZeroDimensional
@@ -73,6 +76,7 @@ library
                        Math.VectorSpace.Docile
                        Math.VectorSpace.Docile.Class
                        Math.VectorSpace.Docile.THHelpers
+  default-extensions:  PackageImports
   other-extensions:    FlexibleInstances, UndecidableInstances, FunctionalDependencies, TypeOperators, TypeFamilies
   build-depends:       base >=4.8 && <5,
                        vector-space >=0.11 && <0.20, MemoTrie <0.7,
@@ -80,6 +84,9 @@ library
                        containers <0.9,
                        vector >=0.12 && <0.14,
                        tagged <0.9,
+                       linear,
+                       free,
+                       lens,
                        free-vector-spaces >= 0.1.4 && < 0.3,
                        linear <1.24, lens <5.4, transformers <0.7,
                        manifolds-core >= 0.6.1.0 && < 0.7,
@@ -92,7 +99,8 @@ library
                        th-lego >=0.3 && <0.4,
                        ghc-typelits-natnormalise >=0.7 && <0.8,
                        type-natural >=1.0 && <1.4,
-                       QuickCheck >=2.15 && <2.16
+                       QuickCheck >=2.15 && <2.16,
+                       linear-smc
   if flag(singletons3)
     build-depends:
                        singletons >=3.0 && <3.3,
@@ -113,6 +121,7 @@ test-suite tasty
                    , linear, vector
                    , constrained-categories
                    , tasty <1.6, tasty-quickcheck <0.12
+  default-extensions: PackageImports
   ghc-options: -threaded "-with-rtsopts -N8 -M2G"
   default-language:    Haskell2010
 

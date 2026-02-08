@@ -61,7 +61,7 @@ import Language.Haskell.TH
 import THLego.Helpers (multiAppE)
 
 
-import Control.Category.Constrained.Prelude hiding ((^))
+import "constrained-categories" Control.Category.Constrained.Prelude hiding ((^))
 import Control.Arrow.Constrained
 import Control.Monad.Trans.State
 

@@ -59,7 +59,7 @@ import qualified Prelude as Hask
 
 import Data.Kind (Type)
 
-import Control.Category.Constrained.Prelude hiding ((^))
+import "constrained-categories" Control.Category.Constrained.Prelude hiding ((^))
 import Control.Arrow.Constrained
 import Control.Monad.Trans.State
 

@@ -23,7 +23,7 @@
 {-# LANGUAGE DerivingStrategies         #-}
 
 import qualified Prelude as Hask
-import Control.Category.Constrained.Prelude
+import "constrained-categories" Control.Category.Constrained.Prelude
 import Control.Arrow.Constrained
 
 import Data.AffineSpace

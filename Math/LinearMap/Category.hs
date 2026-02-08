@@ -143,7 +143,7 @@ import Data.Basis
 import Prelude ()
 import qualified Prelude as Hask
 
-import Control.Category.Constrained.Prelude hiding ((^))
+import "constrained-categories" Control.Category.Constrained.Prelude hiding ((^))
 import Control.Arrow.Constrained
 
 import Linear ( V0(V0), V1(V1), V2(V2), V3(V3), V4(V4)

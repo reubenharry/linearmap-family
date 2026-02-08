@@ -1,0 +1,7 @@
+packages: .
+
+-- Dependency from GitHub (jyp/linear-smc: Linear Types, Symmetric Monoidal Categories)
+source-repository-package
+  type: git
+  location: https://github.com/jyp/linear-smc
+  branch: main

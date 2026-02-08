@@ -40,7 +40,7 @@ import Data.AffineSpace
 import Prelude ()
 import qualified Prelude as Hask
 
-import Control.Category.Constrained.Prelude hiding (type (+))
+import "constrained-categories" Control.Category.Constrained.Prelude hiding (type (+))
 import Control.Arrow.Constrained
 
 import Data.Coerce
